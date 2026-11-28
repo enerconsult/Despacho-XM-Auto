@@ -1,0 +1,25 @@
+fecha,hora,costo_marginal,delta,mpo,planta_marginal,tecnologia,combustible,grupo_combustible,gen_marginal_mwh,disp_marginal_mw,confianza,otros_candidatos
+2026-11-29,1,627123.0,0.0,627123.0,CHIVOR,Hidráulica (embalse),Agua,Agua,101.65,500.0,Alta,
+2026-11-29,2,566468.0,0.0,566468.0,GUATRON,Hidráulica (embalse),Agua,Agua,330.29,336.0,Alta,
+2026-11-29,3,566468.0,0.0,566468.0,GUATRON,Hidráulica (embalse),Agua,Agua,58.76,336.0,Alta,
+2026-11-29,4,512000.0,0.0,512000.0,SOGAMOSO,Hidráulica (embalse),Agua,Agua,661.68,819.0,Alta,
+2026-11-29,5,512000.0,0.0,512000.0,SOGAMOSO,Hidráulica (embalse),Agua,Agua,766.69,819.0,Alta,
+2026-11-29,6,512000.0,0.0,512000.0,SOGAMOSO,Hidráulica (embalse),Agua,Agua,641.31,819.0,Alta,
+2026-11-29,7,512000.0,0.0,512000.0,SOGAMOSO,Hidráulica (embalse),Agua,Agua,111.03,819.0,Alta,
+2026-11-29,8,459227.0,0.0,459227.0,GUAVIO,Hidráulica (embalse),Agua,Agua,1184.99,1250.0,Alta (desambiguada por MPO),GUAJIRA 1
+2026-11-29,9,459227.0,0.0,459227.0,GUAVIO,Hidráulica (embalse),Agua,Agua,700.43,1250.0,Alta (desambiguada por MPO),GUAJIRA 1
+2026-11-29,10,459227.0,0.0,459227.0,GUAVIO,Hidráulica (embalse),Agua,Agua,580.18,1250.0,Alta (desambiguada por MPO),GUAJIRA 1
+2026-11-29,11,459227.0,0.0,459227.0,GUAVIO,Hidráulica (embalse),Agua,Agua,555.99,1250.0,Alta (desambiguada por MPO),GUAJIRA 1
+2026-11-29,12,459227.0,0.0,459227.0,GUAVIO,Hidráulica (embalse),Agua,Agua,760.38,1250.0,Alta (desambiguada por MPO),GUAJIRA 1
+2026-11-29,13,459227.0,0.0,459227.0,GUAVIO,Hidráulica (embalse),Agua,Agua,1015.63,1250.0,Alta (desambiguada por MPO),GUAJIRA 1
+2026-11-29,14,459227.0,0.0,459227.0,GUAVIO,Hidráulica (embalse),Agua,Agua,1207.36,1250.0,Alta (desambiguada por MPO),GUAJIRA 1
+2026-11-29,15,483108.0,0.0,483108.0,BETANIA,Hidráulica (embalse),Agua,Agua,314.53,486.0,Alta (desambiguada por MPO),GUAJIRA 1
+2026-11-29,16,512000.0,0.0,512000.0,SOGAMOSO,Hidráulica (embalse),Agua,Agua,276.2,819.0,Alta,
+2026-11-29,17,566468.0,0.0,566468.0,GUATRON,Hidráulica (embalse),Agua,Agua,256.9,336.0,Alta,
+2026-11-29,18,627123.0,0.0,627123.0,CHIVOR,Hidráulica (embalse),Agua,Agua,429.02,500.0,Alta,
+2026-11-29,19,1355229.0,0.0,1355229.0,TESORITO,Térmica,Gas natural,Gas,42.24,163.0,Alta,
+2026-11-29,20,1390000.0,0.0,1390000.0,SAN CARLOS,Hidráulica (embalse),Agua,Agua,2.45,1240.0,Alta (desambiguada por MPO),TESORITO
+2026-11-29,21,1355229.0,0.0,1355229.0,TESORITO,Térmica,Gas natural,Gas,34.4,163.0,Alta,
+2026-11-29,22,1038151.0,0.0,1038151.0,FLORES 4 CC,Térmica,Gas natural,Gas,162.96,435.0,Alta,
+2026-11-29,23,834090.0,0.0,834090.0,PORCE II,Hidráulica (embalse),Agua,Agua,236.61,405.0,Alta,
+2026-11-29,24,627123.0,0.0,627123.0,CHIVOR,Hidráulica (embalse),Agua,Agua,336.91,500.0,Alta,

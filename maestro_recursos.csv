@@ -141,6 +141,7 @@ DOÑA JUANA,DC,Cogeneración / otros,Biomasa/Otros,OTROS,O,1.7,DOÑA JUANA,2S8S,
 DRUMMOND,DC,Térmica,Gas,GASMBT,T,0.0,DRUMMOND,5QT6,DRUG,exacto,1.0,
 ECOPARQUE SOLAR LA CIRA,ND,Solar fotovoltaica,Sol,SOL,O,9.9,PARQUE SOLAR CRLI,5O49,GNCG,aproximado,0.81,SI
 EL BOSQUE,DC,PCH / hidráulica menor,Agua,AGUA,O,2.28,MENOR EL BOSQUE,BSQ1,ERCG,exacto,1.0,
+EL CAMPANO,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 EL COCUYO,DC,PCH / hidráulica menor,Agua,AGUA,O,0.7,EL COCUYO,2S9L,PCYG,exacto,1.0,
 EL EDEN,DC,PCH / hidráulica menor,Agua,AGUA,O,19.9,EL EDEN,2SW1,PRIG,exacto,1.0,
 EL LIMONAR,DC,PCH / hidráulica menor,Agua,AGUA,O,18.0,PLANTA MENOR EL LIMONAR,LMR1,ENDG,exacto,1.0,

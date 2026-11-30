@@ -1,0 +1,25 @@
+fecha,hora,costo_marginal,delta,mpo,planta_marginal,tecnologia,combustible,grupo_combustible,gen_marginal_mwh,disp_marginal_mw,confianza,otros_candidatos
+2026-12-01,1,985432.0,1257.0,984175.0,TERMOCANDELARIA CC,Térmica,Gas natural,Gas,553.48,555.0,Alta,
+2026-12-01,2,985432.0,1257.0,984175.0,TERMOCANDELARIA CC,Térmica,Gas natural,Gas,326.1,555.0,Alta,
+2026-12-01,3,985432.0,1257.0,984175.0,TERMOCANDELARIA CC,Térmica,Gas natural,Gas,119.03,555.0,Alta,
+2026-12-01,4,924634.0,1257.0,923377.0,GUATRON,Hidráulica (embalse),Agua,Agua,306.25,336.0,Alta (desambiguada por MPO),TERMOCANDELARIA CC
+2026-12-01,5,985432.0,1257.0,984175.0,TERMOCANDELARIA CC,Térmica,Gas natural,Gas,42.54,555.0,Alta,
+2026-12-01,6,985432.0,1257.0,984175.0,TERMOCANDELARIA CC,Térmica,Gas natural,Gas,299.55,555.0,Alta,
+2026-12-01,7,985432.0,1257.0,984175.0,TERMOCANDELARIA CC,Térmica,Gas natural,Gas,263.55,555.0,Alta,
+2026-12-01,8,985432.0,1257.0,984175.0,TERMOCANDELARIA CC,Térmica,Gas natural,Gas,114.66,555.0,Alta,
+2026-12-01,9,924634.0,1257.0,923377.0,GUATRON,Hidráulica (embalse),Agua,Agua,76.88,336.0,Alta (desambiguada por MPO),TERMOCANDELARIA CC
+2026-12-01,10,824924.0,1257.0,823667.0,JAGUAS,Hidráulica (embalse),Agua,Agua,55.03,170.0,Alta (desambiguada por MPO),TERMOCANDELARIA CC
+2026-12-01,11,824924.0,1257.0,823667.0,JAGUAS,Hidráulica (embalse),Agua,Agua,155.92,170.0,Alta (desambiguada por MPO),TERMOCANDELARIA CC
+2026-12-01,12,924634.0,1257.0,923377.0,GUATRON,Hidráulica (embalse),Agua,Agua,330.11,336.0,Alta (desambiguada por MPO),TERMOCANDELARIA CC
+2026-12-01,13,985432.0,1257.0,984175.0,TERMOCANDELARIA CC,Térmica,Gas natural,Gas,5.04,555.0,Alta,
+2026-12-01,14,985432.0,1257.0,984175.0,TERMOCANDELARIA CC,Térmica,Gas natural,Gas,346.2,555.0,Alta,
+2026-12-01,15,1039286.0,1257.0,1038029.0,GUATAPE,Hidráulica (embalse),Agua,Agua,79.31,490.0,Alta,
+2026-12-01,16,1039408.0,1257.0,1038151.0,FLORES 4 CC,Térmica,Gas natural,Gas,54.14,435.0,Alta,
+2026-12-01,17,1050170.0,1257.0,1048913.0,TEBSAB CC,Térmica,Gas natural,Gas,118.32,791.0,Alta,
+2026-12-01,18,1050170.0,1257.0,1048913.0,TEBSAB CC,Térmica,Gas natural,Gas,215.55,791.0,Alta,
+2026-12-01,19,1134522.0,1257.0,1133265.0,LA TASAJERA,Hidráulica (embalse),Agua,Agua,286.95,306.0,Alta (desambiguada por MPO),TEBSAB CC
+2026-12-01,20,1134522.0,1257.0,1133265.0,LA TASAJERA,Hidráulica (embalse),Agua,Agua,286.1,306.0,Alta (desambiguada por MPO),TEBSAB CC
+2026-12-01,21,1134522.0,1257.0,1133265.0,LA TASAJERA,Hidráulica (embalse),Agua,Agua,250.65,306.0,Alta (desambiguada por MPO),TEBSAB CC
+2026-12-01,22,1050170.0,1257.0,1048913.0,TEBSAB CC,Térmica,Gas natural,Gas,123.12,791.0,Alta,
+2026-12-01,23,1039408.0,1257.0,1038151.0,FLORES 4 CC,Térmica,Gas natural,Gas,56.3,435.0,Alta,
+2026-12-01,24,1039286.0,1257.0,1038029.0,GUATAPE,Hidráulica (embalse),Agua,Agua,66.86,490.0,Alta,

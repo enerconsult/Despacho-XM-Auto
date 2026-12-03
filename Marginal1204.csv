@@ -1,0 +1,25 @@
+fecha,hora,costo_marginal,delta,mpo,planta_marginal,tecnologia,combustible,grupo_combustible,gen_marginal_mwh,disp_marginal_mw,confianza,otros_candidatos
+2026-12-04,1,1160000.0,0.0,1160000.0,SOGAMOSO,Hidráulica (embalse),Agua,Agua,790.32,819.0,Alta (desambiguada por MPO),TEBSAB CC
+2026-12-04,2,1160000.0,0.0,1160000.0,SOGAMOSO,Hidráulica (embalse),Agua,Agua,526.39,819.0,Alta (desambiguada por MPO),TEBSAB CC
+2026-12-04,3,1160000.0,0.0,1160000.0,SOGAMOSO,Hidráulica (embalse),Agua,Agua,346.74,819.0,Alta (desambiguada por MPO),TEBSAB CC
+2026-12-04,4,1160000.0,0.0,1160000.0,SOGAMOSO,Hidráulica (embalse),Agua,Agua,182.45,819.0,Alta (desambiguada por MPO),TEBSAB CC
+2026-12-04,5,1160000.0,0.0,1160000.0,SOGAMOSO,Hidráulica (embalse),Agua,Agua,228.13,819.0,Alta (desambiguada por MPO),TEBSAB CC
+2026-12-04,6,1160000.0,0.0,1160000.0,SOGAMOSO,Hidráulica (embalse),Agua,Agua,486.09,819.0,Alta (desambiguada por MPO),TEBSAB CC
+2026-12-04,7,1160000.0,0.0,1160000.0,SOGAMOSO,Hidráulica (embalse),Agua,Agua,417.34,819.0,Alta (desambiguada por MPO),TEBSAB CC
+2026-12-04,8,1160000.0,0.0,1160000.0,SOGAMOSO,Hidráulica (embalse),Agua,Agua,6.13,819.0,Alta (desambiguada por MPO),TEBSAB CC
+2026-12-04,9,1158000.0,0.0,1158000.0,MIEL I,Hidráulica (embalse),Agua,Agua,126.51,384.0,Alta (desambiguada por MPO),TEBSAB CC
+2026-12-04,10,1150915.0,0.0,1150915.0,PORCE II,Hidráulica (embalse),Agua,Agua,258.35,405.0,Alta (desambiguada por MPO),TEBSAB CC
+2026-12-04,11,1150915.0,0.0,1150915.0,PORCE II,Hidráulica (embalse),Agua,Agua,284.16,405.0,Alta (desambiguada por MPO),TEBSAB CC
+2026-12-04,12,1150915.0,0.0,1150915.0,PORCE II,Hidráulica (embalse),Agua,Agua,388.64,405.0,Alta (desambiguada por MPO),TEBSAB CC
+2026-12-04,13,1158000.0,0.0,1158000.0,MIEL I,Hidráulica (embalse),Agua,Agua,25.11,384.0,Alta (desambiguada por MPO),TEBSAB CC
+2026-12-04,14,1158000.0,0.0,1158000.0,MIEL I,Hidráulica (embalse),Agua,Agua,289.23,384.0,Alta (desambiguada por MPO),TEBSAB CC
+2026-12-04,15,1160000.0,0.0,1160000.0,SOGAMOSO,Hidráulica (embalse),Agua,Agua,644.39,819.0,Alta (desambiguada por MPO),TEBSAB CC
+2026-12-04,16,1223994.0,0.0,1223994.0,LA TASAJERA,Hidráulica (embalse),Agua,Agua,284.4,306.0,Alta (desambiguada por MPO),TEBSAB CC
+2026-12-04,17,1294956.0,0.0,1294956.0,BETANIA,Hidráulica (embalse),Agua,Agua,469.72,486.0,Alta (desambiguada por MPO),TEBSAB CC
+2026-12-04,18,1396000.0,0.0,1396000.0,ALBAN,Hidráulica (embalse),Agua,Agua,356.61,405.0,Alta (desambiguada por MPO),TEBSAB CC
+2026-12-04,19,1460000.0,0.0,1460000.0,SAN CARLOS,Hidráulica (embalse),Agua,Agua,791.08,1240.0,Alta (desambiguada por MPO),TEBSAB CC
+2026-12-04,20,1460000.0,0.0,1460000.0,SAN CARLOS,Hidráulica (embalse),Agua,Agua,674.27,1240.0,Alta (desambiguada por MPO),TEBSAB CC
+2026-12-04,21,1460000.0,0.0,1460000.0,SAN CARLOS,Hidráulica (embalse),Agua,Agua,520.6,1240.0,Alta (desambiguada por MPO),TEBSAB CC
+2026-12-04,22,1396000.0,0.0,1396000.0,ALBAN,Hidráulica (embalse),Agua,Agua,291.18,405.0,Alta (desambiguada por MPO),TEBSAB CC
+2026-12-04,23,1396000.0,0.0,1396000.0,ALBAN,Hidráulica (embalse),Agua,Agua,148.21,405.0,Alta (desambiguada por MPO),TEBSAB CC
+2026-12-04,24,1294956.0,0.0,1294956.0,BETANIA,Hidráulica (embalse),Agua,Agua,136.19,486.0,Alta (desambiguada por MPO),TEBSAB CC

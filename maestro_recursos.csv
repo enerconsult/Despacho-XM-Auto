@@ -217,6 +217,7 @@ GD EL CASTILLO III,DC,Solar fotovoltaica,Sol,SOL,O,0.96,GD EL CASTILLO III,5O16,
 GD EL CASTILLO IV,DC,Solar fotovoltaica,Sol,SOL,O,0.96,GD EL CASTILLO IV,5O1C,OTAG,exacto,1.0,
 GD EL CASTILLO V,DC,Solar fotovoltaica,Sol,SOL,O,0.96,GD EL CASTILLO V,5O17,OTAG,exacto,1.0,
 GD EL MANDARINO,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
+GD EL OBLIGADO I,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD EL OBLIGADO II,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD EL OBLIGADO III,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD EL OBLIGADO IV,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
@@ -345,6 +346,7 @@ GD SAN MARTIN,ND,Solar fotovoltaica,Sol,SOL,O,0.99,GD SAN MARTIN,4WWY,EMSG,exact
 GD SAN MARTIN I,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD SAN MARTIN II,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD SAN MARTIN II,4XQA,EMSG,exacto,1.0,
 GD SAN MARTIN III,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD SAN MARTIN III,4Y5T,EMSG,exacto,1.0,
+GD SAN MARTIN NORTE,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD SAN ONOFRE I,DC,Solar fotovoltaica,Sol,SOL,O,0.9,GD SAN ONOFRE I,5PU1,DUCG,exacto,1.0,
 GD SAN ONOFRE II,DC,Solar fotovoltaica,Sol,SOL,O,0.9,GD SAN ONOFRE II,5PTW,DUCG,exacto,1.0,
 GD SAN ONOFRE III,DC,Solar fotovoltaica,Sol,SOL,O,0.9,GD SAN ONOFRE III,5PTU,DUCG,exacto,1.0,

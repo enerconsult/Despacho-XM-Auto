@@ -125,6 +125,7 @@ CENTRO SOLAR,DC,Solar fotovoltaica,Sol,SOL,O,9.9,CENTRO SOLAR,3PXH,GRCG,exacto,1
 CERRITOS,DC,Solar fotovoltaica,Sol,SOL,O,9.9,CERRITOS,3EXB,EPSG,exacto,1.0,
 CHARQUITO,DC,PCH / hidráulica menor,Agua,AGUA,O,19.4,PLANTA MENOR CHARQUITO,CQT1,ENDG,exacto,1.0,
 CHENCHE PURIFICACION,DC,Solar fotovoltaica,Sol,SOL,O,0.0,CHENCHE PURIFICACION,5SEF,ERRG,exacto,1.0,
+CHICALA,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 CHIVOR,DC,Hidráulica (embalse),Agua,AGUA,H,1000.0,CHIVOR GENERADOR,CHVR,CHVG,exacto,1.0,
 COCONUCO,DC,PCH / hidráulica menor,Agua,AGUA,O,4.5,COCONUCO,CCN1,EMEG,exacto,1.0,
 COELLO,DC,PCH / hidráulica menor,Agua,AGUA,O,1.2,COELLO,COE1,ENGG,exacto,1.0,

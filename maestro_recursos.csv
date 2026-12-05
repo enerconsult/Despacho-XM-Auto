@@ -217,6 +217,7 @@ GD EL CASTILLO II,DC,Solar fotovoltaica,Sol,SOL,O,0.96,GD CASTILLO II,5O1A,OTAG,
 GD EL CASTILLO III,DC,Solar fotovoltaica,Sol,SOL,O,0.96,GD EL CASTILLO III,5O16,OTAG,exacto,1.0,
 GD EL CASTILLO IV,DC,Solar fotovoltaica,Sol,SOL,O,0.96,GD EL CASTILLO IV,5O1C,OTAG,exacto,1.0,
 GD EL CASTILLO V,DC,Solar fotovoltaica,Sol,SOL,O,0.96,GD EL CASTILLO V,5O17,OTAG,exacto,1.0,
+GD EL CONGO,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD EL MANDARINO,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD EL OBLIGADO I,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD EL OBLIGADO II,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
@@ -310,6 +311,7 @@ GD NAOS II,DC,Solar fotovoltaica,Sol,SOL,O,0.96,GD NAOS II,4T9M,BIAG,exacto,1.0,
 GD NAOS III,DC,Solar fotovoltaica,Sol,SOL,O,0.96,GD NAOS III,4WP2,BIAG,exacto,1.0,
 GD NAOS IV,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD NAOS V,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
+GD NAOS VI,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD NOVA I,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD NOVA II,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD ORBIS,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD ORBIS,5IM7,BIAG,exacto,1.0,

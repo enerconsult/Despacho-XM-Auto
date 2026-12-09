@@ -1,0 +1,25 @@
+fecha,hora,costo_marginal,delta,mpo,planta_marginal,tecnologia,combustible,grupo_combustible,gen_marginal_mwh,disp_marginal_mw,confianza,otros_candidatos
+2026-12-10,1,957197.65,210.65,956987.0,LA TASAJERA,Hidráulica (embalse),Agua,Agua,190.23,306.0,Alta,
+2026-12-10,2,925210.65,210.65,925000.0,MIEL I,Hidráulica (embalse),Agua,Agua,244.06,390.0,Alta,
+2026-12-10,3,817304.65,210.65,817094.0,EL QUIMBO,Hidráulica (embalse),Agua,Agua,387.86,400.0,Alta,
+2026-12-10,4,817304.65,210.65,817094.0,EL QUIMBO,Hidráulica (embalse),Agua,Agua,236.17,400.0,Alta,
+2026-12-10,5,817304.65,210.65,817094.0,EL QUIMBO,Hidráulica (embalse),Agua,Agua,304.5,400.0,Alta,
+2026-12-10,6,925210.65,210.65,925000.0,MIEL I,Hidráulica (embalse),Agua,Agua,152.19,390.0,Alta,
+2026-12-10,7,925210.65,210.65,925000.0,MIEL I,Hidráulica (embalse),Agua,Agua,145.96,390.0,Alta,
+2026-12-10,8,817304.65,210.65,817094.0,EL QUIMBO,Hidráulica (embalse),Agua,Agua,360.34,400.0,Alta,
+2026-12-10,9,790210.66,210.65,790000.01,SOGAMOSO,Hidráulica (embalse),Agua,Agua,798.79,819.0,Alta,
+2026-12-10,10,790210.66,210.65,790000.01,SOGAMOSO,Hidráulica (embalse),Agua,Agua,656.1,819.0,Alta,
+2026-12-10,11,790210.66,210.65,790000.01,SOGAMOSO,Hidráulica (embalse),Agua,Agua,768.87,819.0,Alta,
+2026-12-10,12,817304.65,210.65,817094.0,EL QUIMBO,Hidráulica (embalse),Agua,Agua,156.59,400.0,Alta,
+2026-12-10,13,817304.65,210.65,817094.0,EL QUIMBO,Hidráulica (embalse),Agua,Agua,201.1,400.0,Alta,
+2026-12-10,14,925210.65,210.65,925000.0,MIEL I,Hidráulica (embalse),Agua,Agua,151.69,390.0,Alta,
+2026-12-10,15,982287.65,210.65,982077.0,GUATAPE,Hidráulica (embalse),Agua,Agua,154.17,420.0,Alta,
+2026-12-10,16,1009387.65,210.65,1009177.0,GUAVIO,Hidráulica (embalse),Agua,Agua,313.24,1250.0,Alta,
+2026-12-10,17,1009387.65,210.65,1009177.0,GUAVIO,Hidráulica (embalse),Agua,Agua,1112.29,1250.0,Alta,
+2026-12-10,18,1009387.65,210.65,1009177.0,GUAVIO,Hidráulica (embalse),Agua,Agua,1215.92,1250.0,Alta,
+2026-12-10,19,1380421.65,210.65,1380211.0,SALVAJINA,Hidráulica (embalse),Agua,Agua,43.51,215.0,Alta (desambiguada por MPO),FLORES 4 CC
+2026-12-10,20,1114021.65,210.65,1113811.0,GUATRON,Hidráulica (embalse),Agua,Agua,139.43,155.0,Alta (desambiguada por MPO),FLORES 4 CC
+2026-12-10,21,1114021.65,210.65,1113811.0,GUATRON,Hidráulica (embalse),Agua,Agua,76.37,155.0,Alta (desambiguada por MPO),FLORES 4 CC
+2026-12-10,22,1009387.65,210.65,1009177.0,GUAVIO,Hidráulica (embalse),Agua,Agua,1152.51,1250.0,Alta,
+2026-12-10,23,1009387.65,210.65,1009177.0,GUAVIO,Hidráulica (embalse),Agua,Agua,544.87,1250.0,Alta,
+2026-12-10,24,982287.65,210.65,982077.0,GUATAPE,Hidráulica (embalse),Agua,Agua,412.57,490.0,Alta,

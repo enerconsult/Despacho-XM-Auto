@@ -1,0 +1,25 @@
+fecha,hora,costo_marginal,delta,mpo,planta_marginal,tecnologia,combustible,grupo_combustible,gen_marginal_mwh,disp_marginal_mw,confianza,otros_candidatos
+2026-12-14,1,940000.0,0.0,940000.0,SOGAMOSO,Hidráulica (embalse),Agua,Agua,294.03,819.0,Alta,
+2026-12-14,2,918881.0,0.0,918881.0,PORCE III,Hidráulica (embalse),Agua,Agua,678.11,700.0,Alta,
+2026-12-14,3,918881.0,0.0,918881.0,PORCE III,Hidráulica (embalse),Agua,Agua,433.73,700.0,Alta,
+2026-12-14,4,918881.0,0.0,918881.0,PORCE III,Hidráulica (embalse),Agua,Agua,317.66,700.0,Alta,
+2026-12-14,5,918881.0,0.0,918881.0,PORCE III,Hidráulica (embalse),Agua,Agua,401.43,700.0,Alta,
+2026-12-14,6,918881.0,0.0,918881.0,PORCE III,Hidráulica (embalse),Agua,Agua,673.57,700.0,Alta,
+2026-12-14,7,918881.0,0.0,918881.0,PORCE III,Hidráulica (embalse),Agua,Agua,694.78,700.0,Alta,
+2026-12-14,8,918881.0,0.0,918881.0,PORCE III,Hidráulica (embalse),Agua,Agua,395.91,700.0,Alta,
+2026-12-14,9,790660.0,0.0,790660.0,SALVAJINA,Hidráulica (embalse),Agua,Agua,122.25,125.0,Alta,
+2026-12-14,10,696250.0,0.0,696250.0,GUATRON,Hidráulica (embalse),Agua,Agua,499.51,512.0,Alta,
+2026-12-14,11,790660.0,0.0,790660.0,SALVAJINA,Hidráulica (embalse),Agua,Agua,0.73,125.0,Alta,
+2026-12-14,12,918881.0,0.0,918881.0,PORCE III,Hidráulica (embalse),Agua,Agua,82.44,700.0,Alta,
+2026-12-14,13,918881.0,0.0,918881.0,PORCE III,Hidráulica (embalse),Agua,Agua,168.87,700.0,Alta,
+2026-12-14,14,918881.0,0.0,918881.0,PORCE III,Hidráulica (embalse),Agua,Agua,495.94,700.0,Alta,
+2026-12-14,15,940000.0,0.0,940000.0,SOGAMOSO,Hidráulica (embalse),Agua,Agua,445.98,819.0,Alta,
+2026-12-14,16,1014496.0,0.0,1014496.0,TERMOCANDELARIA CC,Térmica,Gas natural,Gas,231.12,555.0,Alta,
+2026-12-14,17,1071794.0,0.0,1071794.0,TEBSAB CC,Térmica,Gas natural,Gas,155.72,791.0,Alta,
+2026-12-14,18,1071794.0,0.0,1071794.0,TEBSAB CC,Térmica,Gas natural,Gas,512.51,791.0,Alta,
+2026-12-14,19,1413746.0,0.0,1413746.0,URRA,Hidráulica (embalse),Agua,Agua,80.31,114.0,Alta (desambiguada por MPO),TEBSAB CC
+2026-12-14,20,1284000.0,0.0,1284000.0,CHIVOR,Hidráulica (embalse),Agua,Agua,471.72,500.0,Alta (desambiguada por MPO),TEBSAB CC
+2026-12-14,21,1284000.0,0.0,1284000.0,CHIVOR,Hidráulica (embalse),Agua,Agua,418.86,500.0,Alta (desambiguada por MPO),TEBSAB CC
+2026-12-14,22,1071794.0,0.0,1071794.0,TEBSAB CC,Térmica,Gas natural,Gas,481.47,791.0,Alta,
+2026-12-14,23,1030079.0,0.0,1030079.0,FLORES 4 CC,Térmica,Gas natural,Gas,224.97,435.0,Alta,
+2026-12-14,24,1014496.0,0.0,1014496.0,TERMOCANDELARIA CC,Térmica,Gas natural,Gas,190.08,555.0,Alta,

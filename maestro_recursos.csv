@@ -371,6 +371,7 @@ GD SOL Y CIELO XII,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre)
 GD SOL Y CIELO XIII,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD SOL Y CIELO XIV,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD SOLAR CARACOLI I,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
+GD SOLARIS,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD SOLYCIELO 9,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD SOLYCIELO 9,5JG6,UNGG,exacto,1.0,
 GD SUAMOX,DC,Solar fotovoltaica,Sol,SOL,O,0.925,GD SUAMOX,5NPT,EBSG,exacto,1.0,
 GD TAURAMENA I,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
@@ -441,12 +442,14 @@ LA INGLESA,DC,Solar fotovoltaica,Sol,SOL,O,0.996,LA INGLESA,3NR8,UNGG,exacto,1.0
 LA MARTINA,DC,Solar fotovoltaica,Sol,SOL,O,9.9,LA MARTINA,4SO6,ERRG,exacto,1.0,
 LA MATA,DC,Solar fotovoltaica,Sol,SOL,V,80.0,FUTURA - PV LA MATA,MATA,SLMG,manual,1.0,
 LA MEDINA,DC,Solar fotovoltaica,Sol,SOL,O,9.9,LA MEDINA,3EV3,EPSG,exacto,1.0,
+LA MINA,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 LA NAVETA,DC,PCH / hidráulica menor,Agua,AGUA,O,4.8,LA NAVETA GENERACIÓN,NAV1,IACG,exacto,1.0,
 LA NENERA,DC,Solar fotovoltaica,Sol,SOL,O,0.975,LA NENERA,3JBP,ESNG,exacto,1.0,
 LA PAZ,DC,Solar fotovoltaica,Sol,SOL,O,0.0,LA PAZ,5PUN,GRCG,exacto,1.0,
 LA PITA,DC,PCH / hidráulica menor,Agua,AGUA,O,1.42,PLANTA MENOR LA PITA,PTA1,HLAG,exacto,1.0,
 LA REBUSCA,DC,PCH / hidráulica menor,Agua,AGUA,O,0.7,LA REBUSCA,2QRL,HZEG,exacto,1.0,
 LA SIERPE,DC,Solar fotovoltaica,Sol,SOL,O,19.9,LA SIERPE,3C3Z,AAGG,exacto,1.0,
+LA TABLA,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 LA TASAJERA,DC,Hidráulica (embalse),Agua,AGUA,H,306.0,LATASAJERA GENERADOR,LTSJ,EPMG,manual,1.0,
 LA TOLUA,DC,Solar fotovoltaica,Sol,SOL,O,19.9,LA TOLUA,3HBP,AAGG,exacto,1.0,
 LA VUELTA,DC,PCH / hidráulica menor,Agua,AGUA,O,11.6,PLANTA MENOR LA VUELTA,VLT1,EPMG,exacto,1.0,

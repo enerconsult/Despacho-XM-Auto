@@ -1,0 +1,25 @@
+fecha,hora,costo_marginal,delta,mpo,planta_marginal,tecnologia,combustible,grupo_combustible,gen_marginal_mwh,disp_marginal_mw,confianza,otros_candidatos
+2026-12-15,1,995470.0,0.0,995470.0,FLORES 4 CC,Térmica,Gas natural,Gas,191.83,435.0,Alta,
+2026-12-15,2,903443.0,0.0,903443.0,SOGAMOSO,Hidráulica (embalse),Agua,Agua,717.57,819.0,Alta (desambiguada por MPO),FLORES 4 CC
+2026-12-15,3,903443.0,0.0,903443.0,SOGAMOSO,Hidráulica (embalse),Agua,Agua,484.33,819.0,Alta (desambiguada por MPO),FLORES 4 CC
+2026-12-15,4,903443.0,0.0,903443.0,SOGAMOSO,Hidráulica (embalse),Agua,Agua,334.15,819.0,Alta (desambiguada por MPO),FLORES 4 CC
+2026-12-15,5,903443.0,0.0,903443.0,SOGAMOSO,Hidráulica (embalse),Agua,Agua,385.36,819.0,Alta (desambiguada por MPO),FLORES 4 CC
+2026-12-15,6,903443.0,0.0,903443.0,SOGAMOSO,Hidráulica (embalse),Agua,Agua,649.55,819.0,Alta (desambiguada por MPO),FLORES 4 CC
+2026-12-15,7,903443.0,0.0,903443.0,SOGAMOSO,Hidráulica (embalse),Agua,Agua,603.89,819.0,Alta (desambiguada por MPO),FLORES 4 CC
+2026-12-15,8,903443.0,0.0,903443.0,SOGAMOSO,Hidráulica (embalse),Agua,Agua,352.6,819.0,Alta (desambiguada por MPO),FLORES 4 CC
+2026-12-15,9,768714.0,0.0,768714.0,GUAJIRA 2,Térmica,Mezcla gas-carbón,Carbón,126.53,130.0,Alta (desambiguada por MPO),FLORES 4 CC
+2026-12-15,10,768714.0,0.0,768714.0,GUAJIRA 2,Térmica,Mezcla gas-carbón,Carbón,16.23,130.0,Alta (desambiguada por MPO),FLORES 4 CC
+2026-12-15,11,768714.0,0.0,768714.0,GUAJIRA 2,Térmica,Mezcla gas-carbón,Carbón,94.92,130.0,Alta (desambiguada por MPO),FLORES 4 CC
+2026-12-15,12,903443.0,0.0,903443.0,SOGAMOSO,Hidráulica (embalse),Agua,Agua,190.07,819.0,Alta (desambiguada por MPO),FLORES 4 CC
+2026-12-15,13,903443.0,0.0,903443.0,SOGAMOSO,Hidráulica (embalse),Agua,Agua,239.01,819.0,Alta (desambiguada por MPO),FLORES 4 CC
+2026-12-15,14,903443.0,0.0,903443.0,SOGAMOSO,Hidráulica (embalse),Agua,Agua,557.13,819.0,Alta (desambiguada por MPO),FLORES 4 CC
+2026-12-15,15,995470.0,0.0,995470.0,FLORES 4 CC,Térmica,Gas natural,Gas,342.48,435.0,Alta,
+2026-12-15,16,1017599.0,0.0,1017599.0,TERMOCANDELARIA CC,Térmica,Gas natural,Gas,499.41,555.0,Alta,
+2026-12-15,17,1074965.0,0.0,1074965.0,TEBSAB CC,Térmica,Gas natural,Gas,531.98,791.0,Alta,
+2026-12-15,18,1176415.0,0.0,1176415.0,PORCE III,Hidráulica (embalse),Agua,Agua,83.7,700.0,Alta (desambiguada por MPO),TEBSAB CC
+2026-12-15,19,1251000.0,0.0,1251000.0,CHIVOR,Hidráulica (embalse),Agua,Agua,119.16,500.0,Alta (desambiguada por MPO),TEBSAB CC
+2026-12-15,20,1251000.0,0.0,1251000.0,CHIVOR,Hidráulica (embalse),Agua,Agua,34.75,500.0,Alta (desambiguada por MPO),TEBSAB CC
+2026-12-15,21,1188185.0,0.0,1188185.0,CALIMA,Hidráulica (embalse),Agua,Agua,111.8,132.0,Alta (desambiguada por MPO),TEBSAB CC
+2026-12-15,22,1176415.0,0.0,1176415.0,PORCE III,Hidráulica (embalse),Agua,Agua,54.91,700.0,Alta (desambiguada por MPO),TEBSAB CC
+2026-12-15,23,1074965.0,0.0,1074965.0,TEBSAB CC,Térmica,Gas natural,Gas,74.75,791.0,Alta,
+2026-12-15,24,1017599.0,0.0,1017599.0,TERMOCANDELARIA CC,Térmica,Gas natural,Gas,411.14,555.0,Alta,

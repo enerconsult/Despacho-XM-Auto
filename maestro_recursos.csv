@@ -459,6 +459,7 @@ LAS VIOLETAS,DC,PCH / hidráulica menor,Agua,AGUA,O,0.945,LAS VIOLETAS,3DXJ,PCYG
 LATAM SOLAR LA LOMA,DC,Solar fotovoltaica,Sol,SOL,V,150.0,LATAM SOLAR LA LOMA,3DDT,ENDG,exacto,1.0,
 LOS CABALLEROS,DC,Solar fotovoltaica,Sol,SOL,O,9.9,LOS CABALLEROS,3EV1,EPSG,exacto,1.0,
 LOS GIRASOLES,DC,Solar fotovoltaica,Sol,SOL,O,9.5,LOS GIRASOLES,3HLD,PSGG,exacto,1.0,
+LOS VENADOS,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 LUZMA I,DC,PCH / hidráulica menor,Agua,AGUA,O,19.6,LUZMA I,2TUT,ISGG,exacto,1.0,
 LUZMA II,DC,PCH / hidráulica menor,Agua,AGUA,O,19.6,LUZMA II,2TUV,ISGG,exacto,1.0,
 MAGALLO,DC,PCH / hidráulica menor,Agua,AGUA,O,5.7,MAGALLO,2SS2,HCCG,exacto,1.0,

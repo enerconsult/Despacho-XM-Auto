@@ -159,6 +159,7 @@ FLORES I CC,DC,Térmica,Gas,GASMBT,T,160.0,TERMOFLORES GENERA.,TFL1,TMFG,manual,
 FLORIDA,DC,PCH / hidráulica menor,Agua,AGUA,O,19.9,FLORIDA 2,FLRD,CDIG,aproximado,0.88,SI
 FUNDACION,DC,Solar fotovoltaica,Sol,SOL,V,100.0,FUNDACION,3HF5,ENDG,exacto,1.0,
 GANDALF,DC,Solar fotovoltaica,Sol,SOL,O,0.996,GANDALF,3JQC,UNGG,exacto,1.0,
+GD AFLOAT,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD AGRICOLA SUGAR CANE SAS,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD AGUSTIN I,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD AGUSTIN I,5BPX,UNGG,exacto,1.0,
 GD AGUSTIN II,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD AGUSTIN II,5QFM,UNGG,exacto,1.0,
@@ -300,6 +301,7 @@ GD LURUACO I A III,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre)
 GD LURUACO I A IV,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD LYRA,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD LYRA,5IKR,BIAG,exacto,1.0,
 GD LYRA II,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
+GD MAGANGUE OCCIDENTE,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD MARIANGEL,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD MEISSA II,DC,Solar fotovoltaica,Sol,SOL,O,0.96,GD MEISSA II,5LON,GNYG,exacto,1.0,
 GD MGS 0013 LA MESA,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD MGS 0013 LA MESA,5B15,UNGG,exacto,1.0,
@@ -320,6 +322,8 @@ GD PALMERAS I,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD PALMERAS I,5ISK,OTAG,exact
 GD PALMERAS II,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD PALMERAS II,5ISO,OTAG,exacto,1.0,
 GD PALMERAS III,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD PALMERAS III,5ISL,OTAG,exacto,1.0,
 GD PALMERAS IV,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD PALMERAS IV,5ISM,OTAG,exacto,1.0,
+GD PARQUE SOLAR BOQUE MONTE I,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
+GD PARQUE SOLAR BOQUE MONTE II,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD PARQUE SOLAR GRANADA I,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD PARQUE SOLAR GRANADA I,5AXI,EMSG,exacto,1.0,
 GD PARQUE SOLAR GRANADA II,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD PARQUE SOLAR GRANADA II,5ISS,EMSG,exacto,1.0,
 GD PARQUE SOLAR LA ESPERANZA,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD PARQUE SOLAR LA ESPERANZA,5K7I,EMSG,exacto,1.0,
@@ -357,9 +361,13 @@ GD SAN PELAYO,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD SAN PELAYO,5F74,UNGG,exact
 GD SEMILLA DE EL PASO IIIA,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD SEMILLA DE EL PASO IIIA,5K7O,ERRG,exacto,1.0,
 GD SEMILLA DE EL PASO IVA,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD SEMILLA DE EL PASO IVA,5K7N,ERRG,exacto,1.0,
 GD SEMILLA DE GUACAMAYAL II,DC,Solar fotovoltaica,Sol,SOL,O,0.96,GD SEMILLA DE GUACAMAYAL II,5DW8,GNYG,exacto,1.0,
+GD SEMILLA DE SAN ANTERO I,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
+GD SEMILLA DE SAN ANTERO II,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD SEMILLA DEL PASO IA,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD SEMILLA DEL PASO IA,5IT2,ERRG,exacto,1.0,
 GD SEMILLA DEL PASO III,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD SEMILLA DEL PASO III,5IT3,ERRG,exacto,1.0,
 GD SEMILLAS DE CERETE II,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
+GD SEMILLAS DE SAN ANTERO III,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
+GD SEMILLAS DE SAN ANTERO IV,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD SEMILLAS MONTERIA I,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD SEMILLAS MONTERIA I,5IKT,SNCG,exacto,1.0,
 GD SEMILLAS MONTERIA II,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD SEMILLAS MONTERIA II,5IKU,SNCG,exacto,1.0,
 GD SEVILLANO RURAL I,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD SEVILLANO RURAL I,5LOO,GNYG,exacto,1.0,

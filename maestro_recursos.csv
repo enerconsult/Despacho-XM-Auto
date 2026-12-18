@@ -380,6 +380,7 @@ GD SOL Y CIELO XII,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre)
 GD SOL Y CIELO XIII,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD SOL Y CIELO XIV,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD SOLAR CARACOLI I,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
+GD SOLARA BUGA,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD SOLARIS,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD SOLYCIELO 9,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD SOLYCIELO 9,5JG6,UNGG,exacto,1.0,
 GD SUAMOX,DC,Solar fotovoltaica,Sol,SOL,O,0.925,GD SUAMOX,5NPT,EBSG,exacto,1.0,

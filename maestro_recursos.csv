@@ -169,6 +169,7 @@ GD ALEJANDRIA I,DC,Solar fotovoltaica,Sol,SOL,O,0.99,ALEJANDRIA I,4YLA,PRIG,apro
 GD ALEJANDRIA II,DC,Solar fotovoltaica,Sol,SOL,O,0.99,ALEJANDRIA II,4YLE,PRIG,aproximado,0.9,SI
 GD ALEJANDRIA III,DC,Solar fotovoltaica,Sol,SOL,O,0.99,ALEJANDRIA III,4YLC,PRIG,aproximado,0.9,
 GD ALFEREZ,DC,Solar fotovoltaica,Sol,SOL,O,0.6,GD ALFEREZ,3JPA,EPSG,exacto,1.0,
+GD ALLIOTH,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD ARTEMISA,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD ASTRA I,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD ASTROLUMEN LA GARITA,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD ASTROLUMEN LA GARITA,5FPM,UNGG,exacto,1.0,
@@ -193,6 +194,7 @@ GD CANARIOS I,DC,Solar fotovoltaica,Sol,SOL,O,0.96,GD CANARIOS I,5O1U,OTAG,exact
 GD CANARIOS II,DC,Solar fotovoltaica,Sol,SOL,O,0.96,GD CANARIOS II,5O1W,OTAG,exacto,1.0,
 GD CANARIOS III,DC,Solar fotovoltaica,Sol,SOL,O,0.96,GD CANARIOS III,5OWY,OTAG,exacto,1.0,
 GD CAPILLA I,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
+GD CAPITAL Y SOLUCIONES,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD CAPRICORN,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD CARACOL I,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD CARACOL I,5F41,OTAG,exacto,1.0,
 GD CARACOL II,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD CARACOL II,5F3Y,OTAG,exacto,1.0,

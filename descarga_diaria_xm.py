@@ -20,6 +20,9 @@ MAESTRO_PATH = os.path.join(BASE_DIR, "maestro_recursos.csv")
 SIN_ENVIO = "--sin-envio" in sys.argv or os.getenv("SIN_ENVIO") == "1"
 FECHA_ARG = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--fecha=")), None)
 
+# URL del webhook de Make: viene del secreto MAKE_WEBHOOK_URL (el repo es público; no va en el código)
+WEBHOOK_URL = os.getenv("MAKE_WEBHOOK_URL", "").strip()
+
 ctx = ssl.create_default_context()
 ctx.check_hostname = False
 ctx.verify_mode = ssl.CERT_NONE
@@ -287,8 +290,10 @@ def send_whatsapp_report(conn, target_date_str, horario=None):
         print("[sin envío] Mensaje que se enviaría:\n" + msg)
         return
 
-    webhook_url = "https://hook.us2.make.com/k2gh8wq6gimstrabg61p6ked7ahxxgjv"
-    
+    if not WEBHOOK_URL:
+        sys.exit("ERROR: falta el secreto MAKE_WEBHOOK_URL; no se envió el WhatsApp.")
+    webhook_url = WEBHOOK_URL
+
     payload = {
         "texto": msg,
         "image_url": img_url
@@ -301,7 +306,8 @@ def send_whatsapp_report(conn, target_date_str, horario=None):
         with urllib.request.urlopen(req) as response:
             print("WhatsApp Webhook sent successfully. Make.com response:", response.read().decode('utf-8'))
     except Exception as e:
-        print(f"Error sending webhook: {e}")
+        # Marcar la corrida en rojo en GitHub para que el fallo no pase inadvertido
+        sys.exit(f"Error sending webhook: {e}")
 
 def run_daily_job():
     conn = init_db()
@@ -363,8 +369,10 @@ def run_daily_job():
         print(f"Files not available for {target_date_str}. Sending error hook...")
         import json
         msg = f"⚠️ *Alerta Enerconsult*\nEl portal XM aún no ha publicado los archivos completos de Predespacho Ideal para mañana ({target_date_str}) o sus servidores están temporalmente caídos."
-        webhook_url = "https://hook.us2.make.com/k2gh8wq6gimstrabg61p6ked7ahxxgjv"
-        
+        if not WEBHOOK_URL:
+            sys.exit("ERROR: falta el secreto MAKE_WEBHOOK_URL; no se envió la alerta.")
+        webhook_url = WEBHOOK_URL
+
         # Enviamos un icono de alerta público de Wikipedia para engañar a GreenAPI
         # ya que exige estrictamente la existencia de urlFile cuando usamos el módulo "Send File by URL".
         payload = {

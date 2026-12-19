@@ -21,6 +21,8 @@ jobs:
           python-version: '3.10'
 
       - name: Ejecutar Script de Extracción
+        env:
+          MAKE_WEBHOOK_URL: ${{ secrets.MAKE_WEBHOOK_URL }}
         run: |
           pip install matplotlib pandas
           python descarga_diaria_xm.py

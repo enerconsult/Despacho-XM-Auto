@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: '0 16 * * *' # Corre todos los días a las 16:00 UTC (11:00 AM Colombia)
   workflow_dispatch: # Permite ejecución manual desde GitHub
+    inputs:
+      fecha:
+        description: 'Opcional: reenviar el reporte de esta fecha (AAAA-MM-DD), aunque ya se haya enviado'
+        required: false
+        default: ''
 
 permissions:
   contents: write
@@ -23,9 +28,14 @@ jobs:
       - name: Ejecutar Script de Extracción
         env:
           MAKE_WEBHOOK_URL: ${{ secrets.MAKE_WEBHOOK_URL }}
+          FECHA: ${{ github.event.inputs.fecha }}
         run: |
           pip install matplotlib pandas
-          python descarga_diaria_xm.py
+          if [[ "$FECHA" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]; then
+            python descarga_diaria_xm.py "--fecha=$FECHA"
+          else
+            python descarga_diaria_xm.py
+          fi
 
       - name: Integrar y Subir Cambios (Commit)
         run: |

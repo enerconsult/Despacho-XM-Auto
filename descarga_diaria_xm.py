@@ -14,6 +14,8 @@ BASE_URL = "https://api-portalxm.xm.com.co/administracion-archivos/ficheros/desc
 OFEI_URL = "https://api-portalxm.xm.com.co/administracion-archivos/ficheros/descarga-archivo?ruta=M:/InformacionAgentes/Usuarios/Publico/OFERTAS/INICIAL/{year_month}/{filename}&nombreBlobContainer=storageportalxm"
 HEADERS = {'User-Agent': 'Mozilla/5.0'}
 MAESTRO_PATH = os.path.join(BASE_DIR, "maestro_recursos.csv")
+# Archivos diarios (iMAR, Marginal, PrId, OFEI) en una carpeta aparte; solo se guardan los últimos días
+DATA_DIR = os.path.join(BASE_DIR, "datos")
 
 # --sin-envio: calcula y genera la imagen pero no hace git push ni envía el WhatsApp (para pruebas)
 # --fecha AAAA-MM-DD: procesa ese día en vez de mañana
@@ -62,6 +64,21 @@ def purge_old_data(conn, retention_days=RETENTION_DAYS):
     cursor.execute("DELETE FROM iMAR_Data WHERE Fecha < ?", (cutoff,))
     conn.commit()
     conn.execute("VACUUM")
+
+def purge_old_files(retention_days=RETENTION_DAYS):
+    """Borra de datos/ los iMAR, Marginal, PrId y OFEI fuera de la ventana [hoy - retention_days, mañana].
+    Los nombres solo llevan MMDD, así que un archivo de hace un año también bloquearía el envío
+    de ese día (la idempotencia mira si existe iMARMMDD.txt)."""
+    import re
+    hoy = datetime.date.today()
+    vigentes = {(hoy + datetime.timedelta(days=d)).strftime("%m%d") for d in range(-retention_days, 2)}
+    rx = re.compile(r"^(?:iMAR|Marginal|PrId|OFEI)(\d{4})(?:_NAL)?\.(?:txt|csv)$")
+    if not os.path.isdir(DATA_DIR):
+        return
+    for nombre in os.listdir(DATA_DIR):
+        m = rx.match(nombre)
+        if m and m.group(1) not in vigentes:
+            os.remove(os.path.join(DATA_DIR, nombre))
 
 def download_file(year_month, filename, url_tpl=BASE_URL, intentos=4):
     """Descarga un archivo del portal XM. Reintenta ante fallos momentáneos del portal o de la red,
@@ -206,7 +223,7 @@ def calcular_marginal(target_date_str, f_imar, f_prid, f_ofei):
         _, horario, _, maestro, sin_mapa, nuevos = mm.procesar_dia(f_imar, f_prid, f_ofei, None, maestro)
         horario["fecha"] = target_date_str
         mmdd = target_date_str[5:7] + target_date_str[8:10]
-        horario.to_csv(os.path.join(BASE_DIR, f"Marginal{mmdd}.csv"), index=False, encoding="utf-8")
+        horario.to_csv(os.path.join(DATA_DIR, f"Marginal{mmdd}.csv"), index=False, encoding="utf-8")
         maestro.to_csv(MAESTRO_PATH, index=False, encoding="utf-8-sig")
         if nuevos:
             print(f"[nuevo] recursos que no estaban en el maestro: {', '.join(nuevos)}")
@@ -327,7 +344,7 @@ def run_daily_job():
 
     # Idempotencia: el reporte puede dispararse desde la VPS (apenas XM publica) y también por el
     # cron de GitHub (respaldo). Si el iMAR de ese día ya está en el repo, el reporte ya se envió.
-    if not FECHA_ARG and not SIN_ENVIO and os.path.exists(os.path.join(BASE_DIR, imar_name)):
+    if not FECHA_ARG and not SIN_ENVIO and os.path.exists(os.path.join(DATA_DIR, imar_name)):
         print(f"El reporte de {target_date_str} ya se envió ({imar_name} está en el repositorio). Nada que hacer.")
         conn.close()
         return
@@ -346,20 +363,22 @@ def run_daily_job():
         process_and_save(conn, 'PrId', prid_txt, target_date_str)
         process_and_save(conn, 'iMAR', imar_txt, target_date_str)
         purge_old_data(conn)
+        os.makedirs(DATA_DIR, exist_ok=True)
+        purge_old_files()
 
-        with open(os.path.join(BASE_DIR, prid_name), 'w', encoding='utf-8') as f1:
+        with open(os.path.join(DATA_DIR, prid_name), 'w', encoding='utf-8') as f1:
             f1.write(prid_txt)
-        with open(os.path.join(BASE_DIR, imar_name), 'w', encoding='utf-8') as f2:
+        with open(os.path.join(DATA_DIR, imar_name), 'w', encoding='utf-8') as f2:
             f2.write(imar_txt)
         if ofei_txt:
-            with open(os.path.join(BASE_DIR, ofei_name), 'w', encoding='utf-8') as f3:
+            with open(os.path.join(DATA_DIR, ofei_name), 'w', encoding='utf-8') as f3:
                 f3.write(ofei_txt)
 
         print("Data saved to SQLite successfully.")
 
         from pathlib import Path
-        horario = (calcular_marginal(target_date_str, Path(BASE_DIR) / imar_name, Path(BASE_DIR) / prid_name,
-                                     Path(BASE_DIR) / ofei_name) if ofei_txt else None)
+        horario = (calcular_marginal(target_date_str, Path(DATA_DIR) / imar_name, Path(DATA_DIR) / prid_name,
+                                     Path(DATA_DIR) / ofei_name) if ofei_txt else None)
 
         print("Sending WhatsApp report to Make.com...")
         send_whatsapp_report(conn, target_date_str, horario)

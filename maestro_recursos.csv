@@ -344,6 +344,10 @@ GD POLARIS II,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD POLARIS II,5BQA,UNGG,exact
 GD POLARIS III,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD POLARIS III,5JQL,BIAG,exacto,1.0,
 GD POLARIS IV,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD POSEIDON,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
+GD PRIMAVERA I,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
+GD PRIMAVERA II,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
+GD PRIMAVERA III,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
+GD PRIMAVERA IV,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD PULOY,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD PULOY,4XUX,UNGG,exacto,1.0,
 GD PXV I,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD PXV I,5AUE,ESNG,exacto,1.0,
 GD PXV II,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
@@ -353,6 +357,10 @@ GD ROCKY II,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD SABANA DE TORRES,DC,Solar fotovoltaica,Sol,SOL,O,0.0,GD SABANA DE TORRES,5QFE,UNGG,exacto,1.0,
 GD SAN LUIS DE SINCE OCCIDENTE I,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD SAN MARTIN,ND,Solar fotovoltaica,Sol,SOL,O,0.99,GD SAN MARTIN,4WWY,EMSG,exacto,1.0,
+GD SAN MARTIN ESSA I,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
+GD SAN MARTIN ESSA II,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
+GD SAN MARTIN ESSA III,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
+GD SAN MARTIN ESSA IV,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD SAN MARTIN I,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD SAN MARTIN II,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD SAN MARTIN II,4XQA,EMSG,exacto,1.0,
 GD SAN MARTIN III,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD SAN MARTIN III,4Y5T,EMSG,exacto,1.0,

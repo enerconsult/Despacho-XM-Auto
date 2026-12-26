@@ -161,6 +161,7 @@ FUNDACION,DC,Solar fotovoltaica,Sol,SOL,V,100.0,FUNDACION,3HF5,ENDG,exacto,1.0,
 GANDALF,DC,Solar fotovoltaica,Sol,SOL,O,0.996,GANDALF,3JQC,UNGG,exacto,1.0,
 GD AFLOAT,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD AGRICOLA SUGAR CANE SAS,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
+GD AGUSTIN CODAZZI SUR II,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD AGUSTIN I,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD AGUSTIN I,5BPX,UNGG,exacto,1.0,
 GD AGUSTIN II,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD AGUSTIN II,5QFM,UNGG,exacto,1.0,
 GD AGUSTIN III,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD AGUSTIN III,5QTA,UNGG,exacto,1.0,
@@ -210,6 +211,7 @@ GD CORALITO,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD CORALITO,5IVZ,SNCG,exacto,1.
 GD CRYSTAL,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD CSF ARENALES I,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD CSF ARENALES I,5ISN,GCYG,exacto,1.0,
 GD CSF PINONES,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
+GD CURUMANI OCCIDENTE,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD DELTA II,DC,Solar fotovoltaica,Sol,SOL,O,0.0,GD DELTA III,5WUX,BIAG,aproximado,0.96,
 GD DELTA III,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD DIOCESIS DE RIOHACHA,DC,Solar fotovoltaica,Sol,SOL,O,0.15,GD DIOCESIS DE RIOHACHA,4S66,ELIG,exacto,1.0,
@@ -228,6 +230,7 @@ GD EL OBLIGADO II,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),
 GD EL OBLIGADO III,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD EL OBLIGADO IV,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD EL OBLIGADO V,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
+GD EL PASEO,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD EL PASO NORTE,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD EL PASO NORTE,5O14,COXG,exacto,1.0,
 GD EL ROBLE,DC,Solar fotovoltaica,Sol,SOL,O,,,,,heurística por nombre,0.0,SI
 GD EL TRIUNFO,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI

@@ -57,6 +57,7 @@ AUTOG PINTUCO,DC,Solar fotovoltaica,Sol,SOL,O,1.406,AUTOG PINTUCO,3F5N,ERRG,exac
 AUTOG PTAR BELLO,DC,Térmica menor / cogeneración,Gas,GASMBT,O,5.0,AUTOG PTAR BELLO,3ADA,EPMG,exacto,1.0,
 AUTOG QBCO,DC,Solar fotovoltaica,Sol,SOL,O,3.3,AUTOG QBCO,4WUM,EPSG,exacto,1.0,
 AUTOG REFICAR,DC,Térmica menor / cogeneración,Gas,GASMBT,O,19.9,AUTOG REFICAR,2S8I,GECG,exacto,1.0,
+AUTOG SOL DE ZAWADY,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 AUTOG SOLAR AYACUCHO,ND,Solar fotovoltaica,Sol,SOL,O,,,,,heurística por nombre,0.0,SI
 AUTOG SOLAR PALMIRA,ND,Solar fotovoltaica,Sol,SOL,O,4.99,AUTOG SOLAR PALMIRA II BERRY,3PWF,EPSG,aproximado,0.81,SI
 AUTOG SOLAR PALMIRA II BERRY,DC,Solar fotovoltaica,Sol,SOL,O,4.99,AUTOG SOLAR PALMIRA II BERRY,3PWF,EPSG,exacto,1.0,

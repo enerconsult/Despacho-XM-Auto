@@ -378,6 +378,7 @@ GD SEMILLA DE EL PASO IVA,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD SEMILLA DE EL 
 GD SEMILLA DE GUACAMAYAL II,DC,Solar fotovoltaica,Sol,SOL,O,0.96,GD SEMILLA DE GUACAMAYAL II,5DW8,GNYG,exacto,1.0,
 GD SEMILLA DE SAN ANTERO I,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD SEMILLA DE SAN ANTERO II,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
+GD SEMILLA DE SAN ANTERO V,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD SEMILLA DEL PASO IA,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD SEMILLA DEL PASO IA,5IT2,ERRG,exacto,1.0,
 GD SEMILLA DEL PASO III,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD SEMILLA DEL PASO III,5IT3,ERRG,exacto,1.0,
 GD SEMILLAS DE CERETE II,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
@@ -414,6 +415,8 @@ GD WE202,ND,Solar fotovoltaica,Sol,SOL,O,0.99,GD WE202,5F3P,CERG,exacto,1.0,
 GD WE2021,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD WE2021,5F3Q,CERG,exacto,1.0,
 GD YUAN SOLAR,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD YUAN SOLAR,5H1O,UNGG,exacto,1.0,
 GD YURBAQUA,DC,Solar fotovoltaica,Sol,SOL,O,0.9,GD YURBAQUA,5DW3,UNGG,exacto,1.0,
+GD ZARAGOZA DARIEM I,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
+GD ZARAGOZA II,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GECELCA 3,DC,Térmica,Carbón,CARBON,T,164.0,SUBMERCADO GENERACIÓN GECELCA 3,GEC3,GECG,exacto,1.0,
 GECELCA 32,DC,Térmica,Carbón,CARBON,T,270.0,SUBMERCADO GENERACIÓN GECELCA 32,GE32,GECG,exacto,1.0,
 GR PARQUE SOLAR TUCANES,DC,Solar fotovoltaica,Sol,SOL,O,9.9,GR PARQUE SOLAR TUCANES,3EBN,EPSG,exacto,1.0,
@@ -685,6 +688,7 @@ VALLEDUPAR III,DC,Solar fotovoltaica,Sol,SOL,O,19.9,VALLEDUPAR III,5AXG,EPSG,exa
 VENTANA A,DC,PCH / hidráulica menor,Agua,AGUA,O,2.5,VENTANA GENERADOR 2,VNTA,HDTG,aproximado,0.88,SI
 VENTANA B,DC,PCH / hidráulica menor,Agua,AGUA,O,2.5,VENTANA GENERADOR 2,VNTA,HDTG,aproximado,0.89,SI
 VILLANUEVA,DC,Térmica,Biomasa/Otros,BIOM,T,25.0,VILLANUEVA 1,4YCN,RFVG,aproximado,0.91,
+ZAINO,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 ZAMBRANO II,DC,Solar fotovoltaica,Sol,SOL,O,15.5,ZAMBRANO II,4Z8H,DEPG,exacto,1.0,
 ZEUS,DC,PCH / hidráulica menor,Agua,AGUA,O,9.9,ZEUS,3E9I,CHZG,exacto,1.0,
 ZIPAEMG 2,DC,Térmica,Carbón,CARBON,T,36.0,ZIPA BOGOTA 2 GEN.,ZPA2,ENDG,manual,1.0,

@@ -176,6 +176,7 @@ GD ARTEMISA,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD ASTRA I,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD ASTROLUMEN LA GARITA,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD ASTROLUMEN LA GARITA,5FPM,UNGG,exacto,1.0,
 GD ATTIE KAI PRINCESA NEGRA,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
+GD BAS,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD BASILICA,DC,Solar fotovoltaica,Sol,SOL,O,0.975,GD BASILICA,3JP6,EPSG,exacto,1.0,
 GD BIOSOLAR,DC,Solar fotovoltaica,Sol,SOL,O,0.5,GD BIOSOLAR,5FPK,UNGG,exacto,1.0,
 GD BLANCA ENERGY I,DC,Solar fotovoltaica,Sol,SOL,O,0.1,GD BLANCA ENERGY I,4ZIO,CTEG,exacto,1.0,
@@ -215,6 +216,7 @@ GD CSF PINONES,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0
 GD CURUMANI OCCIDENTE,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD DELTA II,DC,Solar fotovoltaica,Sol,SOL,O,0.0,GD DELTA III,5WUX,BIAG,aproximado,0.96,
 GD DELTA III,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
+GD DELTA IV,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD DIOCESIS DE RIOHACHA,DC,Solar fotovoltaica,Sol,SOL,O,0.15,GD DIOCESIS DE RIOHACHA,4S66,ELIG,exacto,1.0,
 GD EDEQ SOLAR LA TEBAIDA,DC,Solar fotovoltaica,Sol,SOL,O,0.12,GD EDEQ SOLAR LA TEBAIDA,5JRO,EDQG,exacto,1.0,
 GD EDEQ SOLAR MONTENEGRO,DC,Solar fotovoltaica,Sol,SOL,O,0.105,GD EDEQ SOLAR MONTENEGRO,5JRP,EDQG,exacto,1.0,
@@ -331,6 +333,7 @@ GD PALMERAS III,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD PALMERAS III,5ISL,OTAG,e
 GD PALMERAS IV,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD PALMERAS IV,5ISM,OTAG,exacto,1.0,
 GD PARQUE SOLAR BOQUE MONTE I,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD PARQUE SOLAR BOQUE MONTE II,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
+GD PARQUE SOLAR BOQUE MONTE III,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD PARQUE SOLAR GRANADA I,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD PARQUE SOLAR GRANADA I,5AXI,EMSG,exacto,1.0,
 GD PARQUE SOLAR GRANADA II,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD PARQUE SOLAR GRANADA II,5ISS,EMSG,exacto,1.0,
 GD PARQUE SOLAR LA ESPERANZA,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD PARQUE SOLAR LA ESPERANZA,5K7I,EMSG,exacto,1.0,
@@ -620,7 +623,6 @@ SHANGRI LA,DC,Solar fotovoltaica,Sol,SOL,V,160.0,PFV SHANGRI LA,4YCF,ISGG,manual
 SILVIA,DC,PCH / hidráulica menor,Agua,AGUA,O,0.38,SILVIA GENERADOR,SLV1,CDIG,exacto,1.0,
 SINCE,DC,Solar fotovoltaica,Sol,SOL,O,18.5,SINCE,3ENE,EPSG,exacto,1.0,
 SOGAMOSO,DC,Hidráulica (embalse),Agua,AGUA,H,819.0,GENERADOR HIDRAULICO SOGAMOSO,SOG1,ISGG,manual,1.0,
-SOL DE ZAWADY,DC,Solar fotovoltaica,Sol,SOL,O,9.9,SOL DE ZAWADY,5G3U,GRCG,exacto,1.0,
 SOL DEL MAR II,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 SOL Y CIELO I,DC,Solar fotovoltaica,Sol,SOL,O,9.9,SOL Y CIELO I,3KJK,EYCG,exacto,1.0,
 SOL Y CIELO II,DC,Solar fotovoltaica,Sol,SOL,O,0.99,SOL Y CIELO II,4S7I,EYCG,exacto,1.0,

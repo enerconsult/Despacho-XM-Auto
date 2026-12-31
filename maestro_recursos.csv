@@ -206,6 +206,7 @@ GD CARACOLI II,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0
 GD CARACOLI III,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD CHICORAL,DC,Solar fotovoltaica,Sol,SOL,O,0.975,GD CHICORAL,3JPC,EPSG,exacto,1.0,
 GD CHIMBI,DC,Solar fotovoltaica,Sol,SOL,O,0.975,GD CHIMBI,3NGJ,EPSG,exacto,1.0,
+GD CHINU SUR II,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD CHIRIGUANA NORTE I,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD CHIRIGUANA NORTE IV,5LSO,UNGG,aproximado,0.98,
 GD CHIRIGUANA NORTE II,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD CHIRIGUANA NORTE II,5LSN,UNGG,exacto,1.0,
 GD CHIRIGUANA NORTE IV,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD CHIRIGUANA NORTE IV,5LSO,UNGG,exacto,1.0,
@@ -284,6 +285,8 @@ GD GUADALUPE I,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0
 GD GY SAN MARTIN II,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD ISABELA,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD JARDINCITO,DC,Solar fotovoltaica,Sol,SOL,O,,,,,heurística por nombre,0.0,SI
+GD LA ADMIRABLE I,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
+GD LA ADMIRABLE II,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD LA CACICA,DC,Solar fotovoltaica,Sol,SOL,O,,,,,heurística por nombre,0.0,SI
 GD LA CATEDRAL,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD LA CATEDRAL,5H1R,UNGG,exacto,1.0,
 GD LA GENERALA I,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
@@ -317,6 +320,7 @@ GD MGS 0013 LA MESA,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD MGS 0013 LA MESA,5B1
 GD MGS 0030 COX CHIMA ORIENTE,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD MOMPOX NORTE I,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD MOMPOX NORTE II,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
+GD MONTERRUBIO,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD NAOS I,DC,Solar fotovoltaica,Sol,SOL,O,0.96,GD NAOS I,3NLE,UNGG,exacto,1.0,
 GD NAOS II,DC,Solar fotovoltaica,Sol,SOL,O,0.96,GD NAOS II,4T9M,BIAG,exacto,1.0,
 GD NAOS III,DC,Solar fotovoltaica,Sol,SOL,O,0.96,GD NAOS III,4WP2,BIAG,exacto,1.0,
@@ -326,6 +330,9 @@ GD NAOS VI,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD NOVA I,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD NOVA II,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD ORBIS,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD ORBIS,5IM7,BIAG,exacto,1.0,
+GD ORYON IV,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
+GD ORYON V,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
+GD ORYON VI,DC,Solar fotovoltaica,Sol,SOL,V,,,,,sin Capains (OFEI/nombre),0.0,SI
 GD PALERMO,DC,Solar fotovoltaica,Sol,SOL,O,0.975,GD PALERMO,3KOL,EPSG,exacto,1.0,
 GD PALMERAS I,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD PALMERAS I,5ISK,OTAG,exacto,1.0,
 GD PALMERAS II,DC,Solar fotovoltaica,Sol,SOL,O,0.99,GD PALMERAS II,5ISO,OTAG,exacto,1.0,
